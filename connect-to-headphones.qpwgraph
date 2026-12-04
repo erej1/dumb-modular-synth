@@ -1,0 +1,14 @@
+<!DOCTYPE patchbay>
+<patchbay name="connect-to-headphones" version="1.0.5">
+ <items>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="dumb-modular-synth" port="dumb-modular-synth:out_right"/>
+   <input node="DragonFly Red Analog Stereo" port="AudioQuest DragonFly Red v1.0:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="dumb-modular-synth" port="dumb-modular-synth:out_left"/>
+   <input node="DragonFly Red Analog Stereo" port="AudioQuest DragonFly Red v1.0:playback_FL"/>
+  </item>
+ </items>
+</patchbay>
+
